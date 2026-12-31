@@ -68,6 +68,7 @@ Used by `scripts/generate_logprobs.py` (requires CUDA GPU), `figures/logprob_mod
 ```
 numpy
 pandas
+pyarrow
 torch
 transformers
 huggingface_hub
